@@ -1,0 +1,16 @@
+# Airflow artifacts
+logs/
+config/
+plugins/
+
+# Python Virtual Environments
+venv/
+.venv/
+env/
+
+# Python development files
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+.env
